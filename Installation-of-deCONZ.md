@@ -50,6 +50,15 @@ https://sourceforge.net/projects/xming/
 pi@raspberry:~ $ sudo cp .Xauthority /root && sudo deCONZ
 ```
 
+Important note for GUI access
+----------------
+The GUI and the service cannot run together. 
+So if you want to use the GUI for debugging purposes, disable the deconz service and run the GUI.
+```
+pi@raspberry:~ $ sudo systemctl stop deconz
+pi@raspberry:~ $ sudo cp .Xauthority /root && sudo deCONZ
+```
+
 Headless support
 ----------------
 
@@ -61,15 +70,6 @@ Created symlink /etc/systemd/system/multi-user.target.wants/deconz.service → /
 pi@raspberry:~ $ sudo systemctl disable deconz-gui
 pi@raspberry:~ $ sudo systemctl stop deconz-gui
 pi@raspberry:~ $ sudo systemctl start deconz
-```
-
-Important hint
-----------------
-The GUI and the service cannot run together. 
-So if you want to use the GUI for debugging purposes, disable the deconz service and run the GUI.
-```
-pi@raspberry:~ $ sudo systemctl stop deconz
-pi@raspberry:~ $ sudo cp .Xauthority /root && sudo deCONZ
 ```
 
 Change default config
