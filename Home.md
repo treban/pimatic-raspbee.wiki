@@ -1,6 +1,4 @@
-Welcome to the pimatic-raspbee wiki!
-
------------------------
+## Getting started
 #### The first step is to install the Deconz software on the device on which the Zigbee module is installed.
 * run the software as package installation -> [deconz installation guide](https://github.com/treban/pimatic-raspbee/wiki/Installation-of-deCONZ)
 * run deconz as docker container -> [marthoc github project](https://github.com/marthoc/docker-deconz#deconz-docker-image)
