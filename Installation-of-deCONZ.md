@@ -11,7 +11,7 @@ pi@raspberry:~ $ wget http://www.dresden-elektronik.de/rpi/deconz/deconz-latest.
 ```
 pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/deconz-dev-2.05.46.deb
 ```
-> for amd64 you must show if a newer version is available -> https://www.dresden-elektronik.de/deconz/ubuntu/beta/
+> for amd64 you need to check if a newer version is available. -> https://www.dresden-elektronik.de/deconz/ubuntu/beta/
 #### run the installer 
 ``` 
 pi@raspberry:~ $ sudo dpkg -i deconz-latest.deb 
@@ -78,10 +78,11 @@ open the systemd file and change the option "ExecStart="
 ```
 pi@raspberry:~ $ sudo vi /lib/systemd/system/deconz.service
 ```
-> ExecStart=/usr/bin/deCONZ -platform minimal --http-port=80 --ws-port=8080 --dev=/dev/ttyUSB0
+ **ExecStart=/usr/bin/deCONZ -platform minimal --http-port=80 --ws-port=8080 --dev=/dev/ttyUSB0**
+
 - http port
 - websocket port 
-- since version V2_05_31 the device statement is usable to define the usb/serial device
+- from version V2_05_31 the device statement can be used to define the usb/serial device.
 
 after a config change you must reload the config
 ```
