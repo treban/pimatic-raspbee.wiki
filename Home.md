@@ -6,7 +6,7 @@
 #### These are the steps for a firmware update of the hardware. 
 I recommend to do a firmware update at this point directly. 
 In my experience, the manual update is the most reliable. 
-* update the firmware from the raspbee/conbee -> [deconz-rest-plugin wiki](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually)
+* [update the firmware from the raspbee/conbee](https://github.com/treban/pimatic-raspbee/wiki/Update-deconz-firmware-manually)
 -----------------------
 #### Pairing Devices
 The deconz software is first of all independent, which means that devices must first be paired via the WebGui. You can also create groups and scenes. 
