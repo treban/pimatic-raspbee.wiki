@@ -52,8 +52,9 @@ pi@raspberry:~ $ sudo cp .Xauthority /root && sudo deCONZ
 
 Important note for GUI access
 ----------------
-The GUI and the service cannot run together. 
+The GUI and the service **cannot run together**.
 So if you want to use the GUI for debugging purposes, disable the deconz service and run the GUI.
+**And the GUI must be run as root user.**
 ```
 pi@raspberry:~ $ sudo systemctl stop deconz
 pi@raspberry:~ $ sudo cp .Xauthority /root && sudo deCONZ
