@@ -90,4 +90,20 @@ pi@raspberry:~ $ sudo systemctl daemon-reload
 pi@raspberry:~ $ sudo systemctl restart deconz
 ```
 
-
+Update the software
+----------------
+To update the software, simply restart the installer with the latest downloaded package. 
+   * for raspberry devices: 
+```
+pi@raspberry:~ $ wget http://www.dresden-elektronik.de/rpi/deconz/deconz-latest.deb
+```
+   * for amd64 devices: wget 
+```
+pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/deconz-dev-2.05.46.deb
+```
+> for amd64 you need to check if a newer version is available. -> https://www.dresden-elektronik.de/deconz/ubuntu/beta/
+``` 
+pi@raspberry:~ $ sudo dpkg -i deconz-latest.deb 
+or
+pi@raspberry:~ $ sudo dpkg -i econz-dev-2.05.46.deb
+```
