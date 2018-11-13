@@ -7,7 +7,7 @@ First download the software
 ```
 pi@raspberry:~ $ wget http://www.dresden-elektronik.de/rpi/deconz/deconz-latest.deb
 ```
-   * for amd64 devices: wget 
+   * for amd64 devices:
 ```
 pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/deconz-dev-2.05.46.deb
 ```
