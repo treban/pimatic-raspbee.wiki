@@ -3,7 +3,9 @@
 `pi@raspberry:~ $ sudo systemctl stop deconz`
 
 #### Step 2: Download latest deCONZ firmware
-`pi@raspberry:~ $ wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi-latest.bin.GCF`
+Check here fore latest version: https://www.dresden-elektronik.de/rpi/deconz-firmware
+
+`pi@raspberry:~ $ wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26300500.bin.GCF`
 
 #### Step 3: Download and install GCFFlasher. 
 ```
@@ -19,7 +21,7 @@ pi@raspberry:~ $ sudo apt -f install
 
 #### Step 5: Flash deCONZ firmware.
 ```
-pi@raspberry:~ $ sudo GCFFlasher -d 0 -f deCONZ_Rpi-latest.bin.GCF
+pi@raspberry:~ $ sudo GCFFlasher -d 0 -f deCONZ_Rpi_0x26300500.bin.GCF
 ```
 #### Step 6: start deconz again
 `pi@raspberry:~ $ sudo systemctl start deconz`
