@@ -9,14 +9,14 @@ pi@raspberry:~ $ wget http://www.dresden-elektronik.de/rpi/deconz/deconz-latest.
 ```
    * for amd64 devices:
 ```
-pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/deconz-dev-2.05.46.deb
+pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/deconz-2.05.52-qt5.deb
 ```
 > for amd64 you need to check if a newer version is available. -> https://www.dresden-elektronik.de/deconz/ubuntu/beta/
 #### run the installer 
 ``` 
 pi@raspberry:~ $ sudo dpkg -i deconz-latest.deb 
 or
-pi@raspberry:~ $ sudo dpkg -i deconz-dev-2.05.46.deb
+pi@raspberry:~ $ sudo dpkg -i deconz-2.05.52-qt5.deb
 ```
 #### install dependencys
 ```
