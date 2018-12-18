@@ -16,11 +16,11 @@ pi@raspberry:~ $ wget https://www.dresden-elektronik.de/deconz/ubuntu/beta/decon
 ``` 
 pi@raspberry:~ $ sudo dpkg -i deconz-latest.deb 
 or
-pi@raspberry:~ $ sudo dpkg -i econz-dev-2.05.46.deb
+pi@raspberry:~ $ sudo dpkg -i deconz-dev-2.05.46.deb
 ```
 #### install dependencys
 ```
-pi@raspberry:~ $ sudp apt update 
+pi@raspberry:~ $ sudo apt update 
 pi@raspberry:~ $ sudo apt install -f
 ```
 
