@@ -8,12 +8,16 @@ Check here fore latest version: https://www.dresden-elektronik.de/rpi/deconz-fir
 `pi@raspberry:~ $ wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26300500.bin.GCF`
 
 #### Step 3: Download and install GCFFlasher. 
+For raspberry pi:
 ```
 pi@raspberry:~ $ wget https://www.dresden-elektronik.de/rpi/gcfflasher/gcfflasher-latest.deb
 pi@raspberry:~ $ sudo dpkg -i gcfflasher-latest.deb
 pi@raspberry:~ $ sudo apt update
 pi@raspberry:~ $ sudo apt -f install
 ```
+for amd64: 
+Download the firmware here:
+https://www.dresden-elektronik.de/funktechnik/service/download/driver/?L=1
 #### Step 4: Get the device device id
 `pi@raspberry:~ $ sudo GCFFlasher -l`
 
